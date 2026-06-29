@@ -1,72 +1,80 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
-  "name": "Mintlify Starter Kit",
+  "name": "ChainForge",
+  "theme": "luma",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#6366f1",
+    "light": "#818cf8",
+    "dark": "#3730a3"
   },
   "favicon": "/favicon.svg",
-  "navigation": {
-    "pages": [
-      {
-        "group": "Getting Started",
-        "pages": [
-          "index",
-          "quickstart"
-        ]
-      }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
-  },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
-  },
   "navbar": {
-    "links": [
-      {
-        "label": "Support",
-        "href": "mailto:hi@mintlify.com"
-      }
-    ],
     "primary": {
       "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
+      "label": "Open Platform",
+      "href": "https://chainforge.org.zw"
     }
   },
-  "contextual": {
-    "options": [
-      "copy",
-      "view",
-      "chatgpt",
-      "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "open-account",
+              "pricing"
+            ]
+          },
+          {
+            "group": "Trading Signals",
+            "pages": [
+              "signals/overview",
+              "signals/whatsapp-channel",
+              "signals/broker-partners"
+            ]
+          },
+          {
+            "group": "Deposits & Withdrawals",
+            "pages": [
+              "transactions/deposit",
+              "transactions/withdrawal",
+              "transactions/payment-methods"
+            ]
+          },
+          {
+            "group": "AI Analyser",
+            "pages": [
+              "ai-analyser/overview",
+              "ai-analyser/how-to-use",
+              "ai-analyser/supported-instruments"
+            ]
+          },
+          {
+            "group": "Market Data",
+            "pages": [
+              "market/overview",
+              "market/economic-calendar",
+              "market/forex-news"
+            ]
+          },
+          {
+            "group": "Support",
+            "pages": [
+              "faq",
+              "contact"
+            ]
+          }
+        ]
+      }
     ]
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+      "website": "https://chainforge.org.zw",
+      "telegram": "https://whatsapp.com/channel/0029VaVnVETC6ZvgsD8foc3E"
     }
   }
 }

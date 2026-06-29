@@ -1,0 +1,93 @@
+---
+title: "Supported Payment Methods for ChainForge Transactions"
+sidebarTitle: "Payment Methods"
+description: "ChainForge supports EcoCash, InnBucks, FNB EFT, and Binance USDT TRC20 for deposits and withdrawals. A flat 10% desk fee applies to deposits only."
+---
+
+ChainForge connects Zimbabwe's most widely used local payment rails to international trading brokers, letting you fund and liquidate broker accounts without needing a foreign bank account or credit card. You can deposit capital using **EcoCash**, **InnBucks**, or **FNB EFT**, and receive your trading profits back through the same channels. For crypto-native traders, a **Binance USDT TRC20** bridge is available on both the deposit and withdrawal sides of every transaction.
+
+<Note>
+  The **10% desk fee applies to deposits only**. ChainForge deducts 10% of every deposit amount before crediting your broker — for example, a $200 deposit results in $180 credited to your broker. There is **no fee on withdrawals**: your gross withdrawal amount equals your net payout in full.
+</Note>
+
+## Deposit Payment Methods
+
+When you fund a broker account through ChainForge, you pay using one of the following methods. A flat 10% desk fee is deducted from all deposits regardless of method.
+
+### EcoCash
+
+EcoCash is Zimbabwe's dominant mobile money platform, available on any mobile phone. To pay via EcoCash:
+
+1. Open your phone's dialler and dial **\*153\*2\*2\*002905#**
+2. Select **Merchant Payment** from the menu
+3. Enter merchant code **002905** when prompted
+4. Enter the deposit amount and confirm with your EcoCash PIN
+
+EcoCash payments are processed in real time. Screenshot your USSD confirmation message immediately after payment and send it to the ChainForge desk on WhatsApp.
+
+### InnBucks
+
+InnBucks is a mobile money wallet accepted by the ChainForge desk. Use your InnBucks app to make the deposit payment to the ChainForge merchant account. Screenshot the payment confirmation from the InnBucks app and attach it when redirected to WhatsApp.
+
+### FNB EFT
+
+First National Bank EFT allows you to fund your broker account directly via an electronic bank transfer from your FNB account. Log into your FNB online banking portal or app, make the transfer using the bank details displayed during checkout, and screenshot the payment receipt to submit as proof.
+
+## Withdrawal Payout Methods
+
+When you liquidate broker profits through ChainForge, your payout is delivered via one of the following methods. No fee is deducted — you receive the full amount you request.
+
+### EcoCash
+
+Provide your **EcoCash mobile number** and the **name registered on the account** in the withdrawal form. ChainForge will send the payout directly to that number from the MAZ FX (PVT) LTD business account. Confirm that the name matches the EcoCash account holder to avoid processing delays.
+
+### InnBucks
+
+Provide your **InnBucks wallet number** in the withdrawal form. ChainForge will transfer the payout to your InnBucks wallet. Funds are typically available within minutes once the desk processes the request.
+
+### FNB EFT
+
+Provide your **account name**, **account number**, and **branch details** for your First National Bank account. ChainForge initiates the EFT from the MAZ FX (PVT) LTD business account (account number 63051409861). EFT transfers may take slightly longer than mobile money depending on your bank's processing times.
+
+## Binance USDT TRC20 Bridge
+
+The Binance USDT TRC20 bridge is ChainForge's crypto settlement layer. It is used on **both** sides of the transaction flow:
+
+- **For deposits**: if your destination broker is **Binance** (or classified as "Other"), ChainForge funds your broker by sending USDT TRC20 to your provided wallet address after receiving your local payment.
+- **For withdrawals**: regardless of which broker you are liquidating, funds move from your broker to ChainForge's corporate Binance wallet as USDT TRC20, and ChainForge then pays out to your local method.
+
+**ChainForge's corporate Binance wallet address:**
+
+```
+TPvTAj6w8AZQzsnu27TsPjUMR7tNJ9CHgP
+```
+
+**Network: TRC20 (TRON) — USDT only.**
+
+<Warning>
+  **Never send on the wrong network.** The ChainForge Binance wallet only accepts **USDT on the TRC20 (TRON) network**. Transfers sent on ERC20, BEP20, or any other network cannot be recovered. Always verify the network selector in your exchange or wallet app reads **TRC20** before confirming any transfer to this address.
+</Warning>
+
+## Payment Methods at a Glance
+
+| Method | Type | Available For | Notes |
+|---|---|---|---|
+| **EcoCash** | Mobile money | Deposits & Withdrawals | Dial \*153\*2\*2\*002905# for deposit payments; provide number & name for payouts |
+| **InnBucks** | Mobile money wallet | Deposits & Withdrawals | Use InnBucks app; provide wallet number for payouts |
+| **FNB EFT** | Bank transfer | Deposits & Withdrawals | First National Bank; provide account name, number & branch for payouts |
+| **Binance USDT TRC20** | Crypto bridge | Deposits & Withdrawals | TRC20 network only; wallet `TPvTAj6w8AZQzsnu27TsPjUMR7tNJ9CHgP`; verify address carefully |
+
+## Fee Summary by Direction
+
+| Transaction Direction | Desk Fee | Example |
+|---|---|---|
+| **Deposit** | 10% flat | $100 deposit → $10 fee → $90 credited to broker |
+| **Withdrawal** | None | $500 withdrawal → $0 fee → $500 paid out |
+
+## Choosing the Right Method
+
+**Speed**: EcoCash and InnBucks are typically the fastest methods for both deposits and payouts, with confirmations arriving within seconds to a few minutes. FNB EFT and Binance TRC20 transfers depend on your bank or exchange's processing pipeline but are generally still fast.
+
+**Accessibility**: EcoCash has the widest device compatibility in Zimbabwe — it works via USSD on any mobile phone without requiring a smartphone or data connection. InnBucks and FNB EFT require a smartphone app or browser.
+
+**Crypto users**: If your trading activity is entirely within the Binance ecosystem, you can use the USDT TRC20 bridge for both directions — paying in via local rails and receiving back to your Binance wallet, or vice versa.

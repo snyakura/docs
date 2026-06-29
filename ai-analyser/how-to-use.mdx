@@ -1,0 +1,112 @@
+---
+title: "How to Use the ChainForge AI Chart Analyser"
+sidebarTitle: "How to Use"
+description: "Upload a chart screenshot to chainforge.org.zw/ai-analyser and get an AI-generated trade plan in seconds. Step-by-step guide with tips for best results."
+---
+
+Using the ChainForge AI Chart Analyser takes under a minute from start to results. There is no account to create, no settings to configure, and no software to install — the entire experience lives at a single URL. The guide below walks you through each step of the process, from opening the page to reading your trade plan, along with practical tips for getting the sharpest possible output.
+
+## How to analyse a chart
+
+<Steps>
+  <Step title="Open the analyser">
+    Navigate to [chainforge.org.zw/ai-analyser](https://chainforge.org.zw/ai-analyser) in any modern browser on desktop or mobile. The page loads with an upload zone at the centre and a notes field below it — no login prompt, no paywall.
+  </Step>
+
+  <Step title="Upload your chart screenshot">
+    Add your chart image using either method:
+
+    - **Drag and drop** — drag a screenshot file directly from your desktop or downloads folder onto the upload zone.
+    - **Browse files** — click the **Browse files** button inside the upload zone to open your file picker and select the image manually.
+
+    **Supported formats:** PNG and JPG  
+    **Maximum file size:** 8 MB  
+    **Supported chart sources:** TradingView, MetaTrader 4 (MT4), MetaTrader 5 (MT5), and broker platform screenshots
+
+    Once a file is selected, a thumbnail preview of your chart appears inside the upload zone so you can confirm you've attached the right image.
+
+    <Tip>
+      Export your chart at the highest resolution your platform offers. On TradingView, use **Camera icon → Download chart image** to get a clean, full-resolution PNG without browser compression artefacts.
+    </Tip>
+  </Step>
+
+  <Step title="Add optional context in the notes field">
+    Below the upload zone you'll find a free-text notes field. This field is optional but significantly improves output quality when your chart is ambiguous. Use it to provide context the AI cannot read directly from the image:
+
+    - The instrument and timeframe (e.g. `XAUUSD H1`)
+    - Your own observations or bias (e.g. `Expecting bearish continuation after BOS`)
+    - Session context (e.g. `New York open setup`)
+    - Specific questions (e.g. `Is the structure bearish or is this a ranging market?`)
+
+    <Tip>
+      If your chart's timeframe label is cropped, cut off, or not visible at the scale you've exported, always add it in the notes field. The AI will use whatever textual context you supply to sharpen its timeframe identification.
+    </Tip>
+  </Step>
+
+  <Step title="Click Analyse with AI">
+    Click the **Analyse with AI** button. The button is disabled until a valid image file has been attached. Once clicked, the button transitions to a loading state and the AI begins processing your chart.
+
+    Average processing time is approximately **15 seconds**. During this time, Gemini 2.5 Flash reads the visual price data, applies the multi-framework analysis methodology, and composes the structured output.
+
+    Do not navigate away from the page while the analysis is running.
+  </Step>
+
+  <Step title="Read your trade plan">
+    When processing completes, the full analysis appears on screen, structured into seven labelled sections:
+
+    1. **Instrument & Timeframe** — The asset and chart period the AI identified from your screenshot.
+    2. **Market Structure** — Current phase: trending, ranging, breaking out, or reversing, with directional context.
+    3. **Key Levels** — Significant resistance and support zones, liquidity pools, or order block areas visible on the chart.
+    4. **Bias** — The AI's directional call (bullish, bearish, or neutral) together with a confidence percentage.
+    5. **Trade Plan** — Specific price levels for your entry, stop-loss (SL), first take-profit (TP1), and second take-profit (TP2).
+    6. **Invalidation** — The price level or chart condition that, if reached, cancels the trade idea entirely.
+    7. **Notes** — Supplementary observations including confluence factors, risk-sizing context, or session timing remarks.
+
+    <Tip>
+      Cross-reference the AI's key levels against your own chart before executing. The AI reads pixel-level price data from the image — minor rounding of levels is normal and expected. Always confirm the levels sit where you expect them on your live chart.
+    </Tip>
+  </Step>
+
+  <Step title="Start a new analysis">
+    To analyse a different chart, click the **✕ (remove)** icon on the chart thumbnail in the upload zone. This clears the current image and resets the tool to its initial state. You can then upload a new screenshot and repeat the process as many times as needed.
+
+    The notes field is not automatically cleared when you remove the chart — update or clear it manually if the new chart requires different context.
+  </Step>
+</Steps>
+
+## Tips for best results
+
+Getting a high-quality analysis is mostly about submitting a high-quality chart. These practices consistently produce sharper, more actionable output:
+
+<Tip>
+  **Use a clean chart.** Remove cluttered indicator panels, excessive drawing tools, and overlapping labels before screenshotting. A price-action-first chart — clean candles, clear structure — gives the AI the clearest read. Indicators that obscure candle bodies or wicks reduce accuracy.
+</Tip>
+
+<Tip>
+  **Make price levels visible.** Ensure the chart is zoomed so that recent swing highs, swing lows, and the current price are all visible in the frame. If the current price is at the far right edge with only two candles showing, the AI will have limited context for structure identification.
+</Tip>
+
+<Tip>
+  **Label your timeframe in the notes field if it is not on the chart.** This is the single most impactful note you can provide. Timeframe determines whether a level is a minor noise point or a significant structural zone — the AI will always use your explicit note over its own inference.
+</Tip>
+
+<Tip>
+  **Submit the timeframe you intend to trade.** If you are looking for an H1 entry but the screenshot shows a D1 chart for context, the AI will analyse the D1. Upload the execution timeframe. If you want a top-down read, submit two analyses — one for each timeframe.
+</Tip>
+
+<Tip>
+  **Keep the image under 8 MB.** Most standard chart screenshots are well under 2 MB. If your image is larger, export it as a JPEG at 90% quality or crop to the relevant price section before uploading.
+</Tip>
+
+## Troubleshooting
+
+| Issue | What to do |
+|---|---|
+| **The Analyse button stays greyed out** | Confirm a valid PNG or JPG file was attached and the file size is under 8 MB. |
+| **Analysis returns "Unable to determine instrument"** | Add the pair name and timeframe in the notes field and resubmit. |
+| **Analysis takes longer than 30 seconds** | This can occur during peak load. Wait a further 15 seconds before refreshing — refreshing will lose your submission. |
+| **The output looks off for the chart** | Verify that your chart screenshot clearly shows candles and price levels without heavy indicator overlap, then resubmit. |
+
+<Note>
+  The AI Analyser is available 24/7 at 98.4% uptime. For platform status updates or support, contact the ChainForge desk via WhatsApp at **+263 78 429 3089**.
+</Note>

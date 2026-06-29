@@ -1,0 +1,103 @@
+---
+title: "AI Chart Analyser: Instant Trade Plans from Any Chart Screenshot"
+sidebarTitle: "Overview"
+description: "ChainForge AI Analyser uses Gemini 2.5 Flash to analyse any forex, crypto, or index chart screenshot and return a full trade plan with entry, SL, and TP levels."
+---
+
+The ChainForge AI Chart Analyser turns any chart screenshot into a structured, actionable trade plan in roughly 15 seconds. Powered by **THE FOREX MAFIA Intelligence** — built on Google's Gemini 2.5 Flash — the analyser reads your chart the way an experienced trader would: it identifies market structure, marks key levels, determines directional bias, and returns a complete trade plan with entry, stop-loss, and two take-profit targets. No account is required, no configuration is needed, and no data is stored. Upload your chart, click analyse, and you have your read.
+
+<CardGroup cols={2}>
+  <Card title="Instant Trade Plans" icon="bolt" href="/ai-analyser/how-to-use">
+    Upload any chart screenshot and receive a full trade plan — entry, SL, TP1, and TP2 — in an average of 15 seconds.
+  </Card>
+  <Card title="Zero Setup Required" icon="circle-check" href="/ai-analyser/how-to-use">
+    No account, no login, no API keys. Navigate to the analyser page, drop your chart, and the desk handles the rest.
+  </Card>
+  <Card title="80+ Instruments" icon="chart-line" href="/ai-analyser/supported-instruments">
+    Supports forex majors, minors, and exotics, indices, commodities, crypto, and synthetic indices including Volatility 75.
+  </Card>
+  <Card title="24/7 Availability" icon="clock" href="/ai-analyser/how-to-use">
+    The analyser runs around the clock at 98.4% uptime — available whenever a setup appears, regardless of the session.
+  </Card>
+</CardGroup>
+
+## What the analysis includes
+
+Every analysis the AI returns is structured into seven sections, giving you a complete picture of the setup without noise or filler:
+
+| Section | What it tells you |
+|---|---|
+| **Instrument & Timeframe** | Identifies the asset and chart timeframe read from the screenshot |
+| **Market Structure** | Current phase — trending, ranging, breaking out, or reversing |
+| **Key Levels** | Significant support, resistance, and liquidity zones visible on the chart |
+| **Bias** | Directional call (bullish, bearish, or neutral) plus a confidence percentage |
+| **Trade Plan** | Entry price, Stop-Loss (SL), Take-Profit 1 (TP1), and Take-Profit 2 (TP2) |
+| **Invalidation** | The specific price level or condition that cancels the trade idea |
+| **Notes** | Additional observations — confluence, risk considerations, or timing context |
+
+The full output stays under 250 words, keeping the analysis clean and directly executable.
+
+## Example output
+
+Below is a representative AI response for a EURUSD H4 chart submitted with no additional context notes:
+
+```
+Instrument & Timeframe: EURUSD | H4
+
+Market Structure: Bearish. Price has broken below a multi-session consolidation
+range and is printing lower highs. The last minor rally was rejected at the
+previous structure low turned resistance (1.0845).
+
+Key Levels:
+  Resistance: 1.0845 (structure flip), 1.0910 (weekly demand)
+  Support:    1.0760 (daily FVG), 1.0700 (psychological + HTF support)
+
+Bias: Bearish | Confidence: 74%
+
+Trade Plan:
+  Entry:  1.0838 (retest of broken support, now resistance)
+  SL:     1.0862 (above the rejection wick)
+  TP1:    1.0785 (50% of the daily FVG)
+  TP2:    1.0700 (HTF support / psychological level)
+
+Invalidation: A 4H close above 1.0862 negates the bearish case.
+
+Notes: London open confluence increases probability of the retest filling.
+RR on the trade is approximately 1:2.5 to TP2. Reduce size if the DXY
+is showing indecision at the time of entry.
+```
+
+## Analysis methodology
+
+The AI applies the same multi-framework methodology used by THE FOREX MAFIA signals desk. Rather than relying on a single indicator or signal type, the analyser layers several complementary approaches to arrive at its bias and levels:
+
+- **Market Structure** — Break of structure (BOS), change of character (CHoCH), and higher/lower high-low sequences to determine trend phase.
+- **Liquidity** — Identification of buy-side and sell-side liquidity pools, equal highs/lows, and stop-hunt wicks.
+- **Supply and Demand** — Origin zones of impulsive moves used as high-probability entry or reversal areas.
+- **ICT Concepts** — Fair value gaps (FVGs), order blocks, optimal trade entry (OTE) retracements, and killzone timing.
+- **Support & Resistance** — Classical horizontal levels and psychological price handles used for confirmation and target-setting.
+
+## Key statistics
+
+| Metric | Value |
+|---|---|
+| Average response time | ~15 seconds |
+| Instruments supported | 80+ |
+| Platform uptime | 98.4% |
+| Availability | 24/7 |
+
+## Who the AI Analyser is for
+
+**Independent traders seeking a second opinion** — Run your own read on a setup first, then submit the chart to the AI to check your bias alignment, identify any levels you may have missed, or validate your risk parameters before entering.
+
+**Traders reviewing multiple setups** — When several instruments are in play simultaneously, the analyser lets you process each chart quickly and systematically. Submit ten charts in under three minutes and triage which setups deserve your attention.
+
+**Prop desk and funded account traders** — Use the analyser as a structured pre-trade checklist. The seven-section output maps directly onto most prop firm trade journaling requirements, making it faster to document your rationale before execution.
+
+## Pricing
+
+The AI Analyser is available on a **pay-as-you-go (monthly)** basis. There is no subscription lock-in and no per-analysis charge — access is included as part of the ChainForge platform. Visit [chainforge.org.zw/ai-analyser](https://chainforge.org.zw/ai-analyser) to use it now, no account required.
+
+<Note>
+  Analysis quality depends on the clarity of the chart you upload. Charts with clear price levels, visible candles, and a labelled timeframe will produce the most accurate results. See [How to Use](/ai-analyser/how-to-use) for tips on getting the best output.
+</Note>

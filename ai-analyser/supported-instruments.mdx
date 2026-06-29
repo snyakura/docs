@@ -1,0 +1,105 @@
+---
+title: "Instruments Supported by the ChainForge AI Analyser"
+sidebarTitle: "Supported Instruments"
+description: "The ChainForge AI Analyser supports 80+ instruments including forex majors, indices, commodities, crypto, and synthetic indices like Volatility 75."
+---
+
+The ChainForge AI Analyser is not limited to a fixed symbol list. Because the AI reads price structure visually from your chart image, it can work with any instrument that produces a standard candlestick or bar chart — including assets not listed here. The categories below cover the 80+ instruments the analyser has been specifically tested and validated against, spanning forex, indices, commodities, crypto, and synthetic products. If you trade a niche instrument not in the list, upload the chart and add the instrument name in the notes field; the AI will use that context to sharpen its analysis.
+
+## Instrument categories
+
+| Category | Instruments |
+|---|---|
+| **Forex Majors** | EURUSD, GBPUSD, USDJPY, AUDUSD, USDCAD, USDCHF, NZDUSD |
+| **Forex Minors** | EURGBP, EURJPY, GBPJPY, GBPAUD, GBPCAD, GBPCHF, AUDJPY, AUDCAD, AUDNZD, EURAUD, EURCAD, EURCHF, EURNZD, CADJPY, CHFJPY, NZDJPY |
+| **Forex Exotics** | USDZAR, USDMXN, USDSEK, USDNOK, USDDKK, USDTRY, USDSGD, USDHKD, EURTRY, GBPTRY |
+| **Indices** | US30 (Dow Jones), NAS100 (Nasdaq 100), SPX500 (S&P 500), GER40 (DAX 40), UK100 (FTSE 100), FRA40 (CAC 40), JPN225 (Nikkei 225), AUS200 |
+| **Commodities** | XAUUSD (Gold), XAGUSD (Silver), WTI Crude Oil (USOIL), Brent Crude Oil (UKOIL), XPTUSD (Platinum) |
+| **Crypto** | BTCUSD, ETHUSD, BNBUSD, SOLUSD, ADAUSD, XRPUSD, DOTUSD, LTCUSD, LINKUSD, MATICUSD |
+| **Synthetic Indices** | Volatility 10, Volatility 25, Volatility 50, Volatility 75, Volatility 100, Boom 300, Boom 500, Boom 1000, Crash 300, Crash 500, Crash 1000, Step Index, Range Break 100, Range Break 200 |
+
+## Forex majors
+
+The seven major currency pairs form the most liquid segment of the forex market and represent some of the clearest structures for AI analysis. Price levels, fair value gaps, and liquidity sweeps are particularly well-defined on majors, and the AI consistently returns high-confidence bias readings on these instruments.
+
+| Pair | Description |
+|---|---|
+| EURUSD | Euro vs US Dollar — highest volume forex pair globally |
+| GBPUSD | British Pound vs US Dollar — high volatility, clear structure |
+| USDJPY | US Dollar vs Japanese Yen — trend-dominant, responsive to DXY |
+| AUDUSD | Australian Dollar vs US Dollar — commodity-correlated |
+| USDCAD | US Dollar vs Canadian Dollar — oil-correlated |
+| USDCHF | US Dollar vs Swiss Franc — safe-haven dynamics |
+| NZDUSD | New Zealand Dollar vs US Dollar — commodity-correlated |
+
+## Indices
+
+Global equity indices are fully supported. The AI reads index charts exactly as it reads forex — market structure, liquidity zones, and bias remain the same analytical framework regardless of asset class.
+
+| Index | Market | Notes |
+|---|---|---| 
+| US30 | Dow Jones Industrial Average | 30 large-cap US companies |
+| NAS100 | Nasdaq 100 | Tech-heavy US index, high volatility |
+| SPX500 | S&P 500 | Broad US market benchmark |
+| GER40 | DAX 40 | Germany's primary equity index |
+| UK100 | FTSE 100 | UK's largest 100 listed companies |
+| FRA40 | CAC 40 | France's primary equity index |
+| JPN225 | Nikkei 225 | Japan's benchmark index |
+| AUS200 | ASX 200 | Australia's primary equity index |
+
+## Commodities
+
+Gold (XAUUSD) is the most-analysed commodity on the ChainForge desk and produces consistently detailed output. Silver and oil instruments are equally supported, with the AI identifying swing structures and supply/demand zones across all standard commodity charts.
+
+| Instrument | Description |
+|---|---|
+| XAUUSD | Gold vs US Dollar — most popular commodity among ChainForge traders |
+| XAGUSD | Silver vs US Dollar |
+| USOIL / WTI | West Texas Intermediate Crude Oil |
+| UKOIL / Brent | Brent Crude Oil |
+| XPTUSD | Platinum vs US Dollar |
+
+## Crypto
+
+Major cryptocurrency pairs are supported against the US Dollar. Crypto charts tend to show exaggerated structure swings and deep liquidity sweeps — the AI handles these well, though confidence percentages may be lower on assets with thinner liquidity or noisier price action.
+
+| Pair | Asset |
+|---|---|
+| BTCUSD | Bitcoin |
+| ETHUSD | Ethereum |
+| BNBUSD | BNB (Binance Coin) |
+| SOLUSD | Solana |
+| ADAUSD | Cardano |
+| XRPUSD | XRP |
+| DOTUSD | Polkadot |
+| LTCUSD | Litecoin |
+| LINKUSD | Chainlink |
+| MATICUSD | Polygon |
+
+## Synthetic indices
+
+Synthetic indices — available through Deriv and Weltrade — are fully supported by the AI Analyser. These instruments operate 24/7 and are unaffected by real-world market events, making them a distinct analysis challenge. The AI applies the same structural methodology to synthetics as it does to forex, and the output includes the same seven sections.
+
+| Instrument | Type | Notes |
+|---|---|---|
+| Volatility 75 (V75) | Continuous volatility | Most popular synthetic on the ChainForge desk |
+| Volatility 10, 25, 50, 100 | Continuous volatility | Varying volatility intensity levels |
+| Boom 300 / 500 / 1000 | Spike index | Upward spike occurs on average every 300/500/1000 ticks |
+| Crash 300 / 500 / 1000 | Spike index | Downward spike occurs on average every 300/500/1000 ticks |
+| Step Index | Step index | Price moves in fixed increments |
+| Range Break 100 / 200 | Range break | Breaks a range on average every 100 or 200 candles |
+
+<Info>
+  If the instrument name is not visible on your chart — for example, if you've cropped out the pair label or your broker platform doesn't display it prominently — add the instrument name directly in the notes field before submitting. For example: `Instrument: Volatility 75 Index, Timeframe: M5`. This eliminates ambiguity and prevents the AI from having to infer the asset from price characteristics alone, which can reduce accuracy on instruments with similar visual price patterns.
+</Info>
+
+## A note on analysis quality
+
+The AI reads your chart as a visual input. Analysis quality is directly tied to how clearly the chart presents price data. For any instrument, the following conditions produce the best output:
+
+- Candles or bars are clearly rendered and not obscured by indicators
+- At least 50–100 candles of history are visible in the frame
+- The current price and recent swing points are within the visible chart area
+- Price scale labels on the right-hand axis are legible at the uploaded resolution
+
+For instruments not in the lists above — including regional forex pairs, lesser-known altcoins, or broker-specific CFDs — the analyser will still attempt a full analysis. Add the instrument name and any relevant context in the notes field for the most accurate result.

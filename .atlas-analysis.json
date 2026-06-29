@@ -1,0 +1,88 @@
+{
+  "projectType": "saas",
+  "projectName": "ChainForge",
+  "projectDescription": "ChainForge is a fintech trading platform that provides premium forex signals, instant deposits and withdrawals across major brokers, AI-powered chart analysis, and live market data — built for traders in Africa and beyond.",
+  "theme": "luma",
+  "primaryColor": "#6366f1",
+  "lightColor": "#818cf8",
+  "darkColor": "#3730a3",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "open-account",
+              "pricing"
+            ]
+          },
+          {
+            "group": "Trading Signals",
+            "pages": [
+              "signals/overview",
+              "signals/whatsapp-channel",
+              "signals/broker-partners"
+            ]
+          },
+          {
+            "group": "Deposits & Withdrawals",
+            "pages": [
+              "transactions/deposit",
+              "transactions/withdrawal",
+              "transactions/payment-methods"
+            ]
+          },
+          {
+            "group": "AI Analyser",
+            "pages": [
+              "ai-analyser/overview",
+              "ai-analyser/how-to-use",
+              "ai-analyser/supported-instruments"
+            ]
+          },
+          {
+            "group": "Market Data",
+            "pages": [
+              "market/overview",
+              "market/economic-calendar",
+              "market/forex-news"
+            ]
+          },
+          {
+            "group": "Support",
+            "pages": [
+              "faq",
+              "contact"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Premium tier-1 forex and crypto trading signals with entry, SL, and TP",
+    "Instant deposits to MT4, MT5, cTrader, Binance and other major brokers",
+    "Fast withdrawals via EcoCash, InnBucks, and FNB EFT",
+    "AI chart analyser powered by Gemini 2.5 Flash — upload any chart screenshot for a full trade plan",
+    "Live market dashboard with economic calendar, forex heatmap, and news wire",
+    "Multi-broker onboarding with step-by-step account setup for Elev8, Weltrade, and Deriv",
+    "24-hour payout guarantee",
+    "Sub-minute settlement for verified accounts",
+    "Coverage across Africa, EU, and APAC with local payment rail support",
+    "Real-time WhatsApp broadcast channel for market updates"
+  ],
+  "publicApiSurface": [
+    "analyseChart({ imageDataUrl, notes }) — POST server function for AI chart analysis",
+    "Deposit form: personal details, broker selection, payment method, amount",
+    "Withdrawal form: personal details, broker selection, payout method, amount",
+    "Open account flows: Elev8, Weltrade, Deriv step-by-step registration",
+    "WhatsApp contact: +263 78 429 3089",
+    "WhatsApp broadcast channel: https://whatsapp.com/channel/0029VaVnVETC6ZvgsD8foc3E",
+    "EcoCash merchant code: *153*2*2*002905#",
+    "Binance USDT TRC20 wallet: TPvTAj6w8AZQzsnu27TsPjUMR7tNJ9CHgP",
+    "Supported brokers: Deriv, Weltrade, JustMarkets, Octa, Elev8, Binance, OKX"
+  ]
+}
